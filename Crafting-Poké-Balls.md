@@ -8,3 +8,6 @@ To get started, you'll need to saw a <img width="42" height="36" alt="woodbase" 
 
 <img width="740" height="312" alt="split apricorn" src="https://github.com/user-attachments/assets/32f2f609-6e4a-4a92-9714-833c51757e82" />
 <img width="740" height="459" alt="ball lid_example" src="https://github.com/user-attachments/assets/ccc00aa2-8b92-4e7b-92b6-e96f620c895e" />
+
+
+# Assembly
