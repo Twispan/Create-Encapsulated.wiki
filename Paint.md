@@ -6,7 +6,7 @@ This fluid cannot be placed in the world and has no bucket item, it can only be 
 The fluid only works in ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/basin.png) **basins** and is one of the main ways you're going to work with this fluid.
 
 ### Recipes:
-Recipes use [Red Dye](https://minecraft.wiki/w/Red_Dye) as a demonstration; [you](https://i.kym-cdn.com/editorials/icons/original/000/013/069/guy-pointing-at-himself.jpg) can use any [Dye](https://minecraft.wiki/w/Dye). All of the other [recipes](https://www.allrecipes.com/) will still require 250 [mB](https://ftbwiki.org/Millibucket) of [Water](https://en.wikipedia.org/wiki/Water) and [Wheat Flour](https://create.fandom.com/wiki/Wheat_Flour)
+Recipes use [Red Dye](https://minecraft.wiki/w/Red_Dye) as a demonstration; [you](https://i.kym-cdn.com/editorials/icons/original/000/013/069/guy-pointing-at-himself.jpg) can use any [Dye](https://minecraft.wiki/w/Dye). All of the other [recipes](https://minecraft.wiki/w/Recipe_(Java_Edition)) will still require 250 [mB](https://ftbwiki.org/Millibucket) of [Water](https://en.wikipedia.org/wiki/Water) and [Wheat Flour](https://create.fandom.com/wiki/Wheat_Flour)
 
 #### Mixing:
 <img width="370" height="220" alt="image" src="https://github.com/user-attachments/assets/92c76140-b306-46da-b647-8041e29c6a5b" />
