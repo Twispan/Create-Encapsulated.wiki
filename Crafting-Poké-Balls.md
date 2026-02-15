@@ -1,6 +1,6 @@
 # The Starting Materials
 
-To get started, you'll need to saw a <img width="42" height="36" alt="woodbase" src="https://github.com/user-attachments/assets/5976a768-5d65-4809-aa32-e1413bbe6f43" /> **Wooden Base** via putting _any wood plank type_ through a <img width="70" height="46" alt="mechanical saw" src="https://github.com/user-attachments/assets/0ce93ad7-a0b1-4df2-ae65-0d6272d004d5" /> **_Mechanical Saw_**
+To get started, you'll need to saw a **Wooden Base** via putting _any wood plank type_ through a  **_Mechanical Saw_**
 
 <img width="740" height="312" alt="ball base" src="https://github.com/user-attachments/assets/d9b9f4bf-0ad9-45ef-8bcd-47da6a8760eb" />
 
