@@ -6,7 +6,7 @@ This fluid cannot be placed in the world and has no Bucket item; it can only be 
 The fluid only works in ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/basin.png) **Basins** and is one of the main ways you're going to work with this fluid.
 
 ### Recipes:
-(Recipes use Red Dye as a demonstration; you can use any Dye. all of the other recipes will still require Water and Flour)
+(Recipes use Red Dye as a demonstration; you can use any Dye. all of the other recipes will still require 250 mB of [Water](https://en.wikipedia.org/wiki/Water) and [**Wheat Flour**](https://create.fandom.com/wiki/Wheat_Flour))
 
 #### Mixing:
 <img width="370" height="220" alt="image" src="https://github.com/user-attachments/assets/92c76140-b306-46da-b647-8041e29c6a5b" />
