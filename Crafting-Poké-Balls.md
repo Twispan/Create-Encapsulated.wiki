@@ -19,4 +19,4 @@ To get started, you'll need to saw a ![woodbase](https://github.com/Twispan/Crea
 
 # Poké Ball Tiers
 
-"Tier 1" Poké Balls include the Colored Poké Balls (Verdant, Slate, Premier, etc), Heal, and Safari Balls.
+"Tier 1" Poké Balls include the **Colored Poké Balls (Verdant, Slate, Premier, etc), Heal, and Safari Balls**. These Balls are crafted using ![alt](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) [**Copper Nuggets**](https://create.fandom.com/wiki/Copper_Nugget) as their Tiered Material
