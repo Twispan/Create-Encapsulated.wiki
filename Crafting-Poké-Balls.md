@@ -19,6 +19,6 @@ To get started, you'll need to saw a ![woodbase](https://github.com/Twispan/Crea
 
 # Poké Ball Tiers
 
-Some Poké Balls have been re-balanced compared to their Vanilla counterparts, such changes will be elaborated on further in this section.
+Some Poké Balls have been re-balanced compared to their Vanilla counterparts, [such changes will be elaborated on below in this section](https://github.com/Twispan/Create-Encapsulated-1.21.1/wiki/Crafting-Pok%C3%A9-Balls#pok%C3%A9-ball-tiers).
 
 "Tier 1" Poké Balls include the Colored Poké Balls (Verdant, Slate, Premier, etc), Heal, and Safari Balls.
