@@ -1,12 +1,12 @@
 # The Basics
-![paints](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/paintcolors.gif) **Paint** is a new addition from this mod, this is an almost exact replica of dyes, only that they have added functionality and even a fluid version.
+![paints](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/paintcolors.gif) **Paint** is a new addition from this mod, this is an almost exact replica of dyes, only that they have added functionality and even a [fluid](https://minecraft.wiki/w/Fluid) version.
 
-This fluid cannot be placed in the world and has no bucket item, it can only be obtained through crafting, you can make the fluid directly via a ![mixer](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mixer.png) **mixer** or get the paint item via a ![campfire pots](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/cobblemon_campfire_pots.gif) **campfire pot**.
+This [fluid](https://minecraft.wiki/w/Fluid) cannot be placed in the [world](https://minecraft.wiki/w/World) and has no [bucket](https://minecraft.wiki/w/Bucket) [item](https://minecraft.wiki/w/Item), it can only be obtained through [crafting](https://minecraft.wiki/w/Crafting), you can make the [fluid](https://minecraft.wiki/w/Fluid) directly via a ![mixer](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mixer.png) [**mixer**](https://create.fandom.com/wiki/Mechanical_Mixer) or get the paint [item](https://minecraft.wiki/w/Item) via a ![campfire pots](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/cobblemon_campfire_pots.gif) **campfire pot**.
 
 The fluid only works in ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/basin.png) **basins** and is one of the main ways you're going to work with this fluid.
 
 ### Recipes:
-Recipes use [Red Dye](https://minecraft.wiki/w/Red_Dye) as a demonstration; [you](https://i.kym-cdn.com/editorials/icons/original/000/013/069/guy-pointing-at-himself.jpg) can use any [Dye](https://minecraft.wiki/w/Dye). All of the other [recipes](https://minecraft.wiki/w/Recipe_(Java_Edition)) will still require 250 [mB](https://ftbwiki.org/Millibucket) of [Water](https://en.wikipedia.org/wiki/Water) and [Wheat Flour](https://create.fandom.com/wiki/Wheat_Flour)
+Recipes use [Red Dye](https://minecraft.wiki/w/Red_Dye) as a demonstration; [you](https://i.kym-cdn.com/editorials/icons/original/000/013/069/guy-pointing-at-himself.jpg) can use any [Dye](https://minecraft.wiki/w/Dye). All of the other [recipes](https://www.allrecipes.com/) will still require 250 [mB](https://ftbwiki.org/Millibucket) of [Water](https://en.wikipedia.org/wiki/Water) and [Wheat Flour](https://en.wikipedia.org/wiki/Wheat_flour)
 
 #### Mixing:
 <img width="370" height="220" alt="image" src="https://github.com/user-attachments/assets/92c76140-b306-46da-b647-8041e29c6a5b" />
