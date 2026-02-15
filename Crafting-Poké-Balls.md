@@ -11,4 +11,14 @@ To get started, you'll need to saw a ![woodbase](https://github.com/Twispan/Crea
 
 # Assembly
 
+[Poké Balls](https://wiki.cobblemon.com/index.php/Pok%C3%A9_Ball) are assembled via either the **Shapeless Crafting Grid**, or ![alt](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/sequenced_assembly.png) **Sequential Assembly** using a Poké Ball Lid, Base, and either a Copper, Iron/Zinc, or Brass Nugget depending on which tier the Ball belongs to. Some Poké Balls may require additional Paint for the base, such as the Quick or Dream Balls; this is applied in either Shapeless, or sometimes exclusively Sequential Assembly. "Tier 1" (Colored Poké Balls, Heal, and Safari
 
+![alt](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/basic_ball_example.png)
+
+![alt](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/sequential_ball_example.gif)
+
+# Poké Ball Tiers
+
+Some Poké Balls have been re-balanced compared to their Vanilla counterparts, such changes will be elaborated on further in this section.
+
+"Tier 1" Poké Balls include the Colored Poké Balls (Verdant, Slate, Premier, etc), Heal, and Safari Balls.
