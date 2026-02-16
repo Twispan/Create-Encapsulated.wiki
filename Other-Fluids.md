@@ -1,4 +1,4 @@
-# Other fluids (or misc)
+# Basic rundown
 
 The mod also adds extra fluids on already pre-existing cobblemon items for create compatibility and mass producing, these come in different sections, Potions, Vitamins and Other Medicine.
 
