@@ -13,9 +13,11 @@ This fluid is crafted with a full bucket of water and a medicinal leek in a Basi
 After making the fluid, you can do a plethora of recipes with it, such as spouting it in an empty bottle to get the Medicinal Brew item, inside a Recipe Sequence to create an ability capsule, or most importantly, to create other fluids.
 
 **Ability Capsule sequenced assembly**
+
 <img width="375" height="246" alt="image" src="https://github.com/user-attachments/assets/699cbaef-2eae-4644-9507-b244b975a666" />
 
 **Medicinal Brew fluid spouting**
+
 <img width="370" height="154" alt="image" src="https://github.com/user-attachments/assets/2c8a9fdb-2241-4b66-9005-d1d31e09eab1" />
 
 
