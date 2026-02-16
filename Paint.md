@@ -23,6 +23,8 @@ Recipes use Red Dye as a demonstration; you can use any Dye. All of the other re
 #### Crafting
 
 #### Basin interaction
+![basin interaction gif](https://github.com/user-attachments/assets/509423da-0133-40e0-89cb-2041e2cc3497)
+
 
 
 
