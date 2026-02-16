@@ -16,7 +16,7 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 
 ![A series of crafting recipes that show how each Poké Ball is constructed.](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/everyballrecipe.gif)
 
-![A Sequential Assembly recipe depicting the process of making Poké Balls. It starts with an associated lid, a base, and then a Tiered crafting nugget, such as Iron and Zinc](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/sequential_ball_example.gif)
+![A Sequential Assembly recipe depicting the process of making Poké Balls. It starts with an associated lid, a base, and then a Tiered crafting nugget, such as Iron and Zinc](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/sequenced_assembly_recipes.gif)
 
 # Poké Ball Tiers
 
