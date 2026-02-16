@@ -1,6 +1,6 @@
 # The Starting Materials
 
-To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/woodbase.png) **Wooden Base** via putting _[any Wood Plank type](https://minecraft.wiki/w/Planks)_ through a ![icon of a Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png)**_[Mechanical Saw](https://create.fandom.com/wiki/Mechanical_Saw)_**
+To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/woodbase.png) **Wooden Base** via putting any Wood Plank type through a ![icon of a Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png)**_[Mechanical Saw](https://create.fandom.com/wiki/Mechanical_Saw)_**
 
 
 ![basesaw](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_base_saw.png)
