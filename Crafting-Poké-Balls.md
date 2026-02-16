@@ -5,7 +5,7 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 
 ![basesaw](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_base_saw.png)
 
- **Poké Ball Lids** are crafted via splitting an ![Apricorn](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/apricorn.gif) **[Apricorn](https://wiki.cobblemon.com/index.php/Apricorn)** using a ![Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png) **Mechanical Saw**; and ![painting](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) **Painting** it in either the **[Shapeless Crafting Grid](https://minecraft.wiki/w/Crafting)** (see ![Paint](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) "**[Paint](https://github.com/Twispan/Create-Encapsulated-1.21.1/wiki/Paint)**" tab for more information), or a ![filling](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/fillingrecipe.png)**[Filling Recipe](https://create.fandom.com/wiki/Spout)**
+ **Poké Ball Lids** are crafted via splitting an ![Apricorn](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/apricorn.gif) **[Apricorn](https://wiki.cobblemon.com/index.php/Apricorn)** using a ![Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png) **Mechanical Saw**; and ![painting](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) **Painting** it in either the Shapeless Crafting Grid, or a ![filling](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/fillingrecipe.png)**[Filling Recipe.](https://create.fandom.com/wiki/Spout)** See the ![Paint](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) "**[Paint](https://github.com/Twispan/Create-Encapsulated-1.21.1/wiki/Paint)**" tab for more information
 
 ![alt](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/split_apricorn_example.gif)
 ![An example diagram of the process of painting Poké Ball Lids, using a Great Ball as an example. On the left is a Filling recipe, with a Spout filled with Red Paint and a b](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_lid_example.png)
@@ -21,3 +21,5 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 # Poké Ball Tiers
 
 "Tier 1" Poké Balls include the **Colored Poké Balls, Heal, and Safari Balls**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) Copper Nuggets as their Tiered Material
+
+# Master, Origin, and Cherish Balls
