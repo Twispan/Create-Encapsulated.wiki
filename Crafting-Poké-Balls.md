@@ -20,6 +20,6 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 
 # Poké Ball Tiers
 
-"Tier 1" Poké Balls include the **Colored Poké Balls, Heal, and Safari Balls**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) Copper Nuggets as their Tiered Material
+"Tier 1" Poké Balls include the **Colored Poké Balls and their Ancient Variants, Feather Ball, Ancient Heavy Ball, Heal Ball, and Safari Balls**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) Copper Nuggets as their Tiered Material
 
 # Master, Origin, and Cherish Balls
