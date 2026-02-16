@@ -16,10 +16,16 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 
 ![A series of crafting recipes that show how each Poké Ball is constructed.](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/everyballrecipe.gif)
 
-![A Sequential Assembly recipe depicting the process of making Poké Balls. It starts with an associated lid, a base, and then a Tiered crafting nugget, such as Iron and Zinc](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/sequenced_assembly_recipes.gif)
+![A Sequential Assembly recipe depicting the process of making Poké Balls. It starts with an associated lid, a base, and then a Tiered crafting nugget, such as **Iron** and **Zinc**](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/sequenced_assembly_recipes.gif)
 
 # Poké Ball Tiers
 
-"Tier 1" Poké Balls include the **Colored Poké Balls and their Ancient Variants, Feather Ball, Ancient Heavy Ball, Heal Ball, and Safari Balls**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) Copper Nuggets as their Tiered Material
+* "Tier 1" Poké Balls include the **Colored Poké Balls alongside their Ancient Variants, Feather Ball, Ancient Heavy Ball, and Heal Ball**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) **Copper Nuggets** as their Tiered Material
+
+* "Tier 2" Poké Balls include all of the Poké Balls that are crafted using either **Iron _or_ Zinc Nuggets**. This includes the Great Ball/It's Ancient Variant, Six of the Seven Apricorn Balls (Friend, Heavy, Lure, Level, Moon, and Fast), 
+
+* "Tier 3" Poké Balls include all of the Poké Balls that are crafted using **Brass Nuggets**
+
+* "Tier 4" or "Special" Poké Balls are crafted using nonstandard materials or unique methods, such as being exclusive to **Sequential Assembly**. This category includes the Luxury Ball, Beast Ball, Dream Ball, Master Ball, Cherish Ball, and Origin Ball.
 
 # Master, Origin, and Cherish Balls
