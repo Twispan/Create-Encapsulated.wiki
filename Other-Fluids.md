@@ -1,8 +1,8 @@
 # Basic rundown
 
-The mod also adds extra fluids on already pre-existing cobblemon items for create compatibility and mass producing, these come in different sections, Potions, Vitamins and Other Medicine.
+## What other fluids are in the mod?
 
-***
+The mod also adds extra fluids on already pre-existing cobblemon items for create compatibility and mass producing, these come in different sections, Potions, Vitamins and Other Medicine.
 
 But first of all, all of the items will be based off of one fluid, that being the Medicinal Brew Fluid.
 
