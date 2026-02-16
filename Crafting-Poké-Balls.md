@@ -22,9 +22,9 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 
 * "Tier 1" Poké Balls include the **Colored Poké Balls alongside their Ancient Variants, Feather Ball, Ancient Heavy Ball, and Heal Ball**. These Balls are crafted using ![icon of the Copper Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_copper_nugget.png) **Copper Nuggets** as their Tiered Material
 
-* "Tier 2" Poké Balls include all of the Poké Balls that are crafted using either **Iron _or_ Zinc Nuggets**. This includes the Great Ball/It's Ancient Variant, Six of the Seven Apricorn Balls (Friend, Heavy, Lure, Level, Moon, and Fast), 
+* "Tier 2" Poké Balls include all of the Poké Balls that are crafted using either **Iron _or_ Zinc Nuggets**. This includes the Great Ball/It's Ancient Variant, Six of the Seven Apricorn Balls (Friend Ball, Heavy Ball, Lure Ball, Level Ball, Moon Ball, and Fast Ball), Safari Ball, Net Ball, Sport Ball, Park Ball, Leaden Ball, and Wing Ball.
 
-* "Tier 3" Poké Balls include all of the Poké Balls that are crafted using **Brass Nuggets**
+* "Tier 3" Poké Balls include all of the Poké Balls that are crafted using ![icon of the Brass Nugget from Create](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_brass_nugget.png) **Brass Nuggets**. The Poké Balls featured in this category include the Love Ball, Ultra Ball and it's Ancient variant, Dive Ball, Timer Ball, Quick Ball, Repeat Ball, Dusk Ball, Jet Ball, and Gigaton Ball.
 
 * "Tier 4" or "Special" Poké Balls are crafted using nonstandard materials or unique methods, such as being exclusive to **Sequential Assembly**. This category includes the Luxury Ball, Beast Ball, Dream Ball, Master Ball, Cherish Ball, and Origin Ball.
 
