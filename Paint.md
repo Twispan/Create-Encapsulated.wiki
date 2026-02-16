@@ -3,7 +3,7 @@
 
 This fluid cannot be placed in the world and has no bucket item, it can only be obtained through crafting, you can make the fluid directly via a ![Mixer](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mixer.png) **Mechanical Mixer** or get the paint item via a ![campfire pots](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/cobblemon_campfire_pots.gif) **Campfire Pot**.
 
-The fluid only works in ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_basin.png) **Basins** and is one of the main ways you're going to work with this fluid.
+The fluid only works in ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_basin.png) **Basins** and is one of the main ways you're going to work with it.
 
 ### Recipes
 Recipes use Red Dye as a demonstration; you can use any Dye. All of the other recipes will still require 250 mB (Millibuckets) of Water and Wheat Flour.
@@ -16,7 +16,7 @@ Recipes use Red Dye as a demonstration; you can use any Dye. All of the other re
 
 # Uses and functionality
 
-![paints](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/paintcolors.gif) **Paint** is primarily used to make ![pokeball lid](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/pokeball_lids.gif) **Poké Ball lids**, but that's not the only use it has. Paint can also be used as a replacement for dyes via crafting, but you can also dye and redye dyeable items via right-clicking with an applicable item on a ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_basin.png) **Basin**
+![paints](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/paintcolors.gif) **Paint** is primarily used to make ![pokeball lid](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/pokeball_lids.gif) **Poké Ball lids**, but that's not the only use it has. Paint can also be used as a replacement for Dyes via crafting, but you can also Dye and Re-dye Dyeable items via right-clicking with an applicable item on a ![basin](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/create_basin.png) **Basin**
 
 ### Demonstration
 
