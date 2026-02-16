@@ -1,6 +1,6 @@
 # The Starting Materials
 
-To get started, you'll need to saw a ![Poké Ball Base](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/woodbase.png) **Wooden Base** via putting _[any Wood Plank type](https://minecraft.wiki/w/Planks)_ through a ![Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png)**_[Mechanical Saw](https://create.fandom.com/wiki/Mechanical_Saw)_**
+To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/woodbase.png) **Wooden Base** via putting _[any Wood Plank type](https://minecraft.wiki/w/Planks)_ through a ![icon of a Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png)**_[Mechanical Saw](https://create.fandom.com/wiki/Mechanical_Saw)_**
 
 
 ![basesaw](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_base_saw.png)
@@ -8,7 +8,7 @@ To get started, you'll need to saw a ![Poké Ball Base](https://github.com/Twisp
  **Poké Ball Lids** are [crafted](https://minecraft.wiki/w/Crafting) via [splitting](https://www.merriam-webster.com/dictionary/splitting) an ![Apricorn](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/apricorn.gif) **[Apricorn](https://wiki.cobblemon.com/index.php/Apricorn)** using a ![Mechanical Saw](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/mechanical_saw.png) **_[Mechanical Saw](https://create.fandom.com/wiki/Mechanical_Saw)_**; and ![painting](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) **[Painting](https://github.com/Twispan/Create-Encapsulated-1.21.1/wiki/Paint)** it in either the **[Shapeless Crafting Grid](https://minecraft.wiki/w/Crafting)** (see ![Paint](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/paintcolors.gif) "**[Paint](https://github.com/Twispan/Create-Encapsulated-1.21.1/wiki/Paint)**" tab for more information), or a ![filling](https://github.com/Twispan/Create-Encapsulated-1.21.1/blob/main/resources/fillingrecipe.png)**[Filling Recipe](https://create.fandom.com/wiki/Spout)**
 
 ![alt](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/split_apricorn_example.gif)
-![alt](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_lid_example.png)
+![An example diagram of the process of painting Poké Ball Lids, using a Great Ball as an example. On the left is a Filling recipe, with a Spout filled with Red Paint and a b](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/ball_lid_example.png)
 
 # Assembly
 
