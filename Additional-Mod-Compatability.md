@@ -1,6 +1,8 @@
 **Create: Encapsulated adds additional compatibility with a variety of other mod; primarily focused on giving items and blocks recipe compatibility with  the Create mod's machines. This page will also include content that our dependency mod, Create: World of Color, implements**
 
 ## Cobblemon: Mega Showdown
+* All of the battle gimmick items (Mega Rings, Dynamax Band, Etc) Can be recycled in Create's Millstone to return some used material back to you. With the exception of the Omni Ring, which can only be broken down in Crushing Wheels.
+* Dynamax Candy and Max Honey can be made in a Create Mixer
 
 ## Cobblemon: Shadowed Hearts
 
