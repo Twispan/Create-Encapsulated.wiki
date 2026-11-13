@@ -13,7 +13,7 @@ Slugma can be placed into an Empty Blaze Burner to create a Slugma Burner. Slugm
 The heat Slugma provides will last longer the higher the level it is.
 * Below 25, the duration of each fuel will be halved.
 * Starting from 25, the duration will be normal. 
-* From level 75, the duration will be increased by 50%
+* From level 50, the duration will be increased by 50%
 * And when Slugma is level 100, the duration will be doubled
 
 Slugma can be assigned to be a Conductor on a contraption when its burner is placed down and is provided a schedule; or as a Stock Keeper when its burner is placed next to a Stock Ticker.
