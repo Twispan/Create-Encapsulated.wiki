@@ -2,11 +2,13 @@
 
 ## Cobblemon: Mega Showdown
 * All of the battle gimmick items (Mega Rings, Dynamax Band, Etc) Can be recycled in Create's Millstone to return some used material back to you. With the exception of the Omni Ring, which can only be broken down in Crushing Wheels.
-* Dynamax Candy and Max Honey can be made in a Create Mixer
-* Meteroid Evolution Stone Ore can be crushed for the chance to yield additional materials
+* Dynamax Candy and Max Honey can be made in a Create Mixer.
+* Meteroid Evolution Stone Ore can be crushed for the chance to yield additional materials.
 
 ## Cobblemon: Shadowed Hearts
-* 
+* Umbrafall Shells can be hit with the compactor to turn them into their Cracked variants.
+* Most Umbrafall blocks can be crushed to yield Shadow Dust and additional Shadow Crystals.
+* Scents can be made in Create's Mixers.
 
 ## Create: World of Color
 
