@@ -8,6 +8,8 @@
 ## Cobblemon: Shadowed Hearts
 * Umbrafall Shells can be hit with the compactor to turn them into their Cracked variants.
 * Most Umbrafall blocks can be crushed to yield Shadow Dust and additional Shadow Crystals.
+* Purified Crystals can be crushed to return Purified Dust, the same goes for Shadow Crystals.
+
 * Scents can be made in Create's Mixers.
 
 ## Create: World of Color
