@@ -46,5 +46,3 @@ To get started, you'll need to saw a ![icon of a Poké Ball Base](https://github
 ![origin ball recipe sequence](https://github.com/Twispan/Create-Encapsulated/blob/v1.1.0/resources/origin_ball_recipe.gif?)
 
 ![cherish ball sequential assembly recipe](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/cherish_ball_recipe.png)
-
-## Additional Mod Compatability
