@@ -29,4 +29,4 @@
 
 ![image from create aeronautics modrinth page](https://cdn.modrinth.com/data/oWaK0Q19/images/b0f37794880f9da33cb27db1f8782ef40a6611df.png)
 
-> The Mitochondriac Mark is a reference to the fact that [the Mitochondrion is the powerhouse of the cell](https://en.wikipedia.org/wiki/Mitochondria). With it being applied to Pokémon that can be assigned to appliances, they become the powerhouse of your factories. 
+*  The Mitochondriac Mark is a reference to the fact that [the Mitochondrion is the powerhouse of the cell](https://en.wikipedia.org/wiki/Mitochondria). With it being applied to Pokémon that can be assigned to appliances, they become the powerhouse of your factories. 
