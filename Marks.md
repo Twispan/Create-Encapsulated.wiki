@@ -1,15 +1,29 @@
-**In vanilla Cobblemon, [Marks](https://wiki.cobblemon.com/index.php/Mark) are cosmetic badges that can be found randomly applied to wild caught Pokemon. Create: Encapsulated currently adds nine new ones, two of which can only be found at specific Y-levels.**
+**In vanilla Cobblemon, [Marks](https://wiki.cobblemon.com/index.php/Mark) are cosmetic badges that can be found randomly applied to wild caught Pokemon. Create: Encapsulated currently adds ten new ones.**
 
 
-## Randomly applied Marks
+| Icon  | Name | Title | Mark Description | Hex Code | Obtaining Method |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+| ![a yellow wrench](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mechanic.png)  | Mechanic Mark  | Title: _____the Resourceful | "A mark for a resourceful Pokémon."  | #E8B45B  | Found randomly on wild Pokémon  |
+| ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  | ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
 
-* **Mechanic Mark** | Title: _____the Resourceful | "A mark for a resourceful Pokémon." | Color: **#E8B45B**
 
-![a yellow wrench](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mechanic.png)
 
-* **Factory Mark** | Title: _____the Industrious | "A mark for an industrious Pokémon." | Color: **#977043**
 
-![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)
+
+
+| ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  | ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  |
+
+
+
+
 
 * **Engineer Mark** | Title: _____the Railfan | "A mark for a Pokémon that dreams of riding the rails." | Color: **#B83F40**
 
