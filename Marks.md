@@ -21,6 +21,7 @@
 
 * Most of the currently added marks are references to different features in the Create mod and it's modding ecosystem
 > The Factory, Mechanic, Piping, Core, and Imitation Marks are references to different blocks and items in Create; that being the Wrench, Cogwheels, Mechanical Drills, and Copper Pipes. While not being direct, the Imitation mark is a reference to Create's Copycat blocks.
+> The Artist Mark is a reference to Create: Encapsulated's library mod: Create: World of Color
 
 > The Engineer Mark is a reference to Create v0.5's Train contraptions. While the "____ the Railfan" title refers to someone that has a strong recreational interest in rail transportation systems and generally Trains.
 
