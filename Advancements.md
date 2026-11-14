@@ -9,7 +9,7 @@
 | Condensing of power  | Assemble a fragment of Origin Alloy  | Put a lid on it  | Have a piece of Origin Alloy in the inventory |
 | Master? I hardly know 'er!  | Create a replica of the Origin Ball; the tool once used to contain the Almighty Sinnoh | Condensing of power  | Have a Origin Ball in the inventory  |
 | Slugma, listen very carefully  | Put a Slugma into an Empty Blaze Burner  | Create: Encapsulated  | Put a Slugma into an Empty Blaze Burner  |
-| The Legendary Super Slugma  | Feed a Slugma a Blaze Cake while its in a Blaze Burner  | Slugma, listen very carefully  | Feed a Slugma a Blaze Cake while its in a Blaze Burner  |
+| The Legendary Super Slugma  | Feed a Slugma a Blaze Cake while its in a Blaze Burner  | Slugma, listen very carefully  | Feed a Slugma a Blaze Cake while its in a Blaze Burner to Super-Heat it  |
 
 
 ## Trivia
