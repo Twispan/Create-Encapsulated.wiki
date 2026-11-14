@@ -1,3 +1,4 @@
+# Advancements
 | Advancement  | In-Game Description | Parent | Actual requirements (if different) | 
 |     :---:      |     :---:      |     :---:      |     :---:      |
 | Create: Encapsulated  | Automation of the Encapsulation™  | Root | Gained automatically when launching mod for the first time  |
@@ -10,3 +11,6 @@
 | Master? I hardly know 'er!  | Create a replica of the Origin Ball; the tool once used to contain the Almighty Sinnoh | Condensing of power  | Have a Origin Ball in the inventory  |
 | Slugma, listen very carefully  | Put a Slugma into an Empty Blaze Burner  | Create: Encapsulated  | Put a Slugma into an Empty Blaze Burner  |
 | The Legendary Super Slugma  | Feed a Slugma a Blaze Cake while its in a Blaze Burner  | Slugma, listen very carefully  | Feed a Slugma a Blaze Cake while its in a Blaze Burner  |
+
+
+## Trivia
