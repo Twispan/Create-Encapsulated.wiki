@@ -1,4 +1,4 @@
-**Create: Encapsulated adds a new type of Create machines that certain Pokemon can be assigned to; and in return, they help provide power to machines from Create.**
+**Create: Encapsulated adds a new type of Create machines that certain Pokemon can be assigned to. And in return, they help provide power to machines from Create.**
 
 ## Slugma Burners
 
