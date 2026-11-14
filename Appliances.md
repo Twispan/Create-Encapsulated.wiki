@@ -20,6 +20,8 @@ The heat ![slugma](https://github.com/Twispan/Create-Encapsulated/blob/main/reso
 
 Slugma can be assigned to be a Conductor on a ![a red train](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_engineer.png) [Train](https://create.fandom.com/wiki/Train) when its ![Slugma Burner](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugmaburner_icon.png) **Burner** is placed down and is provided a [Train Schedule](https://create.fandom.com/wiki/Train_Schedule); or as a Stock Keeper when its ![Slugma Burner](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugmaburner_icon.png) **Burner** is placed next to a [Stock Ticker](https://create.fandom.com/wiki/Stock_Ticker).
 
+![alt](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugma_conductor.png) ![alt](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugma_stockticker.png)
+
 
 # Trivia
 
