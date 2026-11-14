@@ -6,6 +6,7 @@
 * Phase 1: Smouldering - Does not provide any heat for mixing, but provides the "passive" heat level for [Steam Engines](https://create.fandom.com/wiki/Steam_Engine). This is the default state when placing the Burner, or when **Slugma**'s fuel runs out.
 * Phase 2: Heated - Enables recipes that require heating. Lasts for the fuel's burn time and provides 1 heating level to [Steam Engines](https://create.fandom.com/wiki/Steam_Engine) per ![Slugma Burner](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugmaburner_icon.png) **Slugma Burner**.
 * Phase 3: Super-Heated — Enables every [Mixing](https://create.fandom.com/wiki/Mechanical_Mixer) recipe and provides 2 heating levels to [Steam Engines](https://create.fandom.com/wiki/Steam_Engine) per ![Slugma Burner](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugmaburner_icon.png) **Slugma Burner**.
+
 ![a display of every state of a slugma burner](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugma_display.png)
 
 ### Additional Functionality
