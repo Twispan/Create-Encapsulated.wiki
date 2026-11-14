@@ -25,9 +25,7 @@ Slugma can be assigned to be a Conductor on a ![a red train](https://github.com/
 
 # Trivia
 
-* When a shiny Slugma is Super-Heated, its body turns a bright purple instead of the sky blue a normal Slugma becomes. This is based on Slugma's shiny coloration from Pokemon Stadium 2.
-
-![alt](https://bluemoonfalls.com/images/sprites/stadium2/shiny/218.gif)
+* When a shiny Slugma is Super-Heated, its body turns a bright purple instead of the sky blue a normal Slugma becomes. This is based on Slugma's shiny coloration from [Pokemon Stadium 2](https://bluemoonfalls.com/pages/general/stadium-gif-archive).
 > Super-Heated Shiny Slugma's cyan eyes are an additional reference to [Son Goku's](https://en.wikipedia.org/wiki/Goku) Super Saiyan transformation from the Dragon Ball Z anime.
 
 
