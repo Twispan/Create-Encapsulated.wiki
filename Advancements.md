@@ -1,4 +1,3 @@
-# Advancements
 | Advancement  | In-Game Description | Parent | Actual requirements (if different) | 
 |     :---:      |     :---:      |     :---:      |     :---:      |
 | Create: Encapsulated  | Automation of the Encapsulation™  | Root | Gained automatically when launching mod for the first time  |
