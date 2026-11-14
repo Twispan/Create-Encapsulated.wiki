@@ -13,7 +13,7 @@
 
 The heat ![slugma](https://github.com/Twispan/Create-Encapsulated/blob/main/resources/slugma_icon.gif)**Slugma** provides will last longer the higher the [level](https://bulbapedia.bulbagarden.net/wiki/Experience) it is.
 * Below 25, the duration of each fuel will be _**halved.**_
-* Starting from 25, the duration will be `**normal.**` 
+* Starting from 25, the duration will be _**normal.**_
 * From [level](https://bulbapedia.bulbagarden.net/wiki/Experience) 50, the duration will be increased by _**50%**_
 * And when **Slugma** is [level](https://bulbapedia.bulbagarden.net/wiki/Experience) 100, the duration will be _**doubled**_
 
