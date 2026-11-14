@@ -13,3 +13,4 @@
 
 
 ## Trivia
+* The advancement for crafting a Cherish Ball is a reference to one of the hosts of Pokémon Sunday, a weekly broadcasted Japanese TV show that ran from October 3, 2004 to September 26, 2010; [Shōko Nakagawa](https://bulbapedia.bulbagarden.net/wiki/Sh%C5%8Dko_Nakagawa). The first event Pokémon distributed in a Cherish Ball was [Shokotan's Tropius](https://bulbapedia.bulbagarden.net/wiki/List_of_local_Japanese_event_Pok%C3%A9mon_distributions_in_Generation_IV#Shokotan_Tropius) from Pokémon Centers in Japan from February 2nd to the 12th, 2007. 
