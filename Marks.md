@@ -2,66 +2,21 @@
 
 
 | Icon  | Name | Title | Mark Description | Hex Code | Obtaining Method |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-| ![a yellow wrench](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mechanic.png)  | Mechanic Mark  | Title: _____the Resourceful | "A mark for a resourceful Pokémon."  | #E8B45B  | Found randomly on wild Pokémon  |
-| ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  | ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
-|     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |     :---:      |
+|     :---:      |     :---:      |     ----      |     :---:      |     :---:      |     :---:      |
+| ![a yellow wrench](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mechanic.png)  | Mechanic Mark  | _____ the Resourceful | "A mark for a resourceful Pokémon."  | #E8B45B  | Found randomly on wild Pokémon  |
+| ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | _____ the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  | ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  |
+![a red train](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_engineer.png) |     Engineer Mark      |    _____ the Railfan      |     "A mark for a Pokémon that dreams of riding the rails."      |     #B83F40      |     Found randomly on wild Pokémon     |
+|    ![an orange L shaped pipe](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_piping.png)       |     Piping Mark      |     _____ the Plumber      |     "A mark for a Pokémon with an interest in fluid networks."      |     #E47B55      |    Found randomly on wild Pokémon      |
+|     ![a cream colored cardboard box](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_delivery.png)      |    Delivery Mark     |     _____ the Courier      |     "A mark for a Pokémon that enjoys relaying messages."      |     #D7B084      |     Found randomly on wild Pokémon      |
+|     ![a blue shopping bag](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_shopkeep.png)      |     Shopkeep Mark      |     _____ the Merchant      |     "A mark for a Pokémon that likes to trade items."      |     #3B86D1     |     Found randomly on wild Pokémon      |
+|     ![two ambiguous animals. the one on the left is looking at the animal next to it with a question mark above its head. The animal to the right has a large smiley face and dot eyes, implying that it is a ditto copying the other animal](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_imitation.png)      |     Imitation Mark      |     _____ the Copycat      |     "A mark for a copycat Pokémon."      |     #868978      |     Found randomly on wild Pokémon      |
+|     ![a light blue airship](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_aeronaut.png)      |     Aeronaut Mark      |     _____ the Cloud-Skipper     |     "A mark for a Pokémon found at the sky's limit."      |     #81C0F1      |     75% chance to be found on wild Pokémon caught above y=300      |
+|     ![a gray digging drill](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_core.png)      |     Core Mark      |     _____ the Excavator      |     "A mark for a Pokémon found deep below the surface."      |     #98A3A3      |     35% chance to be found on wild Pokémon caught below y=-40     |
+|     ![a light green hamster running on a wheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mitochondriac.png)      |     Mitochondriac Mark      |      _____ the Mitochondriac      |     "A mark for a Pokémon that has helped power your appliances."      |     #3A8644      |     Granted to a Pokémon that has been assigned to an Appliance (Slugma Burner, Etc)      |
 
 
 
-
-
-
-| ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  | ![a brown cogwheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_factory.png)  | Factory Mark  | Title: _____the Industrious  | "A mark for an industrious Pokémon."  | #977043  | Found randomly on wild Pokémon  |
-
-
-
-
-
-* **Engineer Mark** | Title: _____the Railfan | "A mark for a Pokémon that dreams of riding the rails." | Color: **#B83F40**
-
-![a red train](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_engineer.png)
-
-* **Piping Mark** | Title: _____the Plumber | "A mark for a Pokémon with an interest in fluid networks." | Color: **#E47B55**
-
-![an orange L shaped pipe](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_piping.png)
-
-* **Delivery Mark** | Title: _____the Courier | "A mark for a Pokémon that enjoys relaying messages." | Color: **#D7B084**
-
-![a cream colored cardboard box](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_delivery.png)
-
-* **Shopkeep Mark** | Title: _____the Merchant | "A mark for a Pokémon that likes to trade items." | Color: **#3B86D1**
-
-![a blue shopping bag](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_shopkeep.png)
-
-* **Imitation Mark** | Title: _____the Copycat | "A mark for a copycat Pokémon." | Color: **#868978**
-
-![two ambiguous animals. the one on the left is looking at the animal next to it with a question mark above its head. The animal to the right has a large smiley face and dot eyes, implying that it is a ditto copying the other animal](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_imitation.png)
-
-## Y-level Marks
-
-* **Aeronaut Mark** | Title: _____the Cloud-Skipper | "A mark for a Pokémon found at the sky's limit." | Color: **#81C0F1** | 75% chance to be found above y=300
-
-![a light blue airship](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_aeronaut.png)
-
-* **Core Mark** | Title: _____the Excavator | "A mark for a Pokémon found deep below the surface." | Color: **#98A3A3** | 35% chance to be found below y=-40
-
-![a gray digging drill](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_core.png)
-
-## Special Marks
-
-* **Mitochondriac Mark** | Title: _____the Mitochondriac | "A mark for a Pokémon that has helped power your appliances." | Color: **#3A8644** | Granted to a Pokémon that has been assigned to an Appliance.
-
-![a light green hamster running on a wheel](https://github.com/Twispan/Create-Encapsulated/blob/v1.2.0/src/main/resources/assets/cobblemon/textures/gui/mark/mark_mitochondriac.png)
-
-### References
+### Trivia
 
 * Most of the currently added marks are references to different features in the Create mod and it's modding ecosystem
 > The Factory, Mechanic, Piping, Core, and Imitation Marks are references to different blocks and items in Create; that being the Wrench, Cogwheels, Mechanical Drills, and Copper Pipes. While not being direct, the Imitation mark is a reference to Create's Copycat blocks.
