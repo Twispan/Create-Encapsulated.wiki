@@ -1,4 +1,4 @@
-**In vanilla Cobblemon, [Marks](https://wiki.cobblemon.com/index.php/Mark) are cosmetic badges that can be found randomly applied to wild caught Pokemon. Create: Encapsulated currently adds ten new ones.**
+**In vanilla Cobblemon, [Marks](https://wiki.cobblemon.com/index.php/Mark) are cosmetic badges that can be found randomly applied to wild caught Pokemon. Create: Encapsulated currently adds 11 new ones.**
 
 
 | Icon  | Name | Title | Mark Description | Hex Code | Obtaining Method |
