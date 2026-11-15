@@ -10,7 +10,7 @@
 * Most Umbrafall blocks can be crushed to yield Shadow Dust and additional Shadow Crystals.
 * Purified Crystals can be crushed to return Purified Dust, the same goes for Shadow Crystals.
 
-* Scents can be made in Create's Mixers.
+* Scents can be made in Create's Mixers using the same materials from their original recipes.
 
 ## Create: World of Color
 
