@@ -10,7 +10,7 @@
 | It's either perfect, or it's not it  | Create a replica of the Origin Ball; the tool once used to contain the Almighty Sinnoh | Condensing of power  | Have a Origin Ball in the inventory  |
 | Slugma, listen very carefully  | Put a Slugma into an Empty Blaze Burner  | Create: Encapsulated  | Put a Slugma into an Empty Blaze Burner  |
 | The Legendary Super Slugma  | Feed a Slugma a Blaze Cake while its in a Slugma Burner  | Slugma, listen very carefully  | Feed a Slugma a Blaze Cake while its in a Slugma Burner to Super-Heat it  |
-| Limit Breaker  | Bring a Slugma past its full potential by feeding it a Blaze Cake when its at its highest level  | The Legendary Super Slugma  | Super-Heat a level 100 Slugma  |
+| Limit Breaker  | Bring a Slugma past its full potential by feeding it a Lava Bucket when its at its highest level  | The Legendary Super Slugma  | Feed a Lava Bucket to a level 100 Slugma  |
 
 
 ## Trivia
