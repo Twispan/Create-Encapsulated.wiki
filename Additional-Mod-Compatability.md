@@ -11,6 +11,7 @@
 * Purified Crystals can be crushed to return Purified Dust, the same goes for Shadow Crystals.
 
 * Scents can be made in Create's Mixers using the same materials from their original recipes.
+* The Dark Ball can be made with Automated Assembly using the same materials from its original recipe.
 
 ## Create: World of Color
 
